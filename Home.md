@@ -13,12 +13,14 @@
 1. 명도,대비 등의 색 보정과 색 사상, 색조화, 양자화 혹은 다른 색 공간으로의 색 변환
 1. 디지털 합성 혹은 광학 합성 (둘 이상의 영상을 결합하는 것).
 1. 내삽, 모자이크 벗기기, 베이어 필터를 이용한 [Raw 이미지 형식][4] 복구
-1. 영상 정합
+1. [영상 정합][6]
 1. 영상 변형
 1. 영상 인식(글자 인식, 얼굴 인식 등)
-1. 영상 분할
+1. [영상 분할][7]
 1. 다수의 영상을 합쳐 [HDR][5](High dynamic range)영상 만들기
 1. 기하학적 해싱을 이용한 2차원 물체 인식
 
 [4]: https://ko.wikipedia.org/wiki/Raw_%EC%9D%B4%EB%AF%B8%EC%A7%80_%ED%8F%AC%EB%A7%B7
 [5]: https://ko.wikipedia.org/wiki/HDR
+[6]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EC%A0%95%ED%95%A9
+[7]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EB%B6%84%ED%95%A0
