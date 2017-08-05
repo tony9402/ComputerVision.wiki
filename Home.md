@@ -24,3 +24,6 @@
 [5]: https://ko.wikipedia.org/wiki/HDR
 [6]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EC%A0%95%ED%95%A9
 [7]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EB%B6%84%ED%95%A0
+
+출처 : [Wikipedia][8]
+[8]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EC%B2%98%EB%A6%AC
