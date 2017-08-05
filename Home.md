@@ -25,6 +25,21 @@
 [6]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EC%A0%95%ED%95%A9
 [7]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EB%B6%84%ED%95%A0
 
+## 응용
+1. 컴퓨터 비전
+1. 그림 순서 정렬
+1. 증강 현실
+1. 얼굴 검출
+1. 특징 검출
+1. 차선 이탈 검출
+1. 비광학적 영상
+1. 의료 영상 처리
+1. 현미경 영상 처리
+1. 형태 영상 처리
+1. 원격 탐사
+
+
 출처 : [Wikipedia][8]
 
 [8]: https://ko.wikipedia.org/wiki/%EC%98%81%EC%83%81_%EC%B2%98%EB%A6%AC
+ 
