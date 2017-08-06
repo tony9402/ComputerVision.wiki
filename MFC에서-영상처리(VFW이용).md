@@ -21,4 +21,5 @@
 ***
 
 
-OpenCV대신 VFW(Video for windows)를 이용하기 위해 Visual Studio MFC에서 몇가지를 추가해야한다.
+> ### 2. 웹캠 연결 소스
+OpenCV대신 VFW(Video for windows)를 이용하기 위해 Visual Studio MFC에서 몇가지 소스를 추가해야한다.
