@@ -36,7 +36,7 @@
 > LRESULT CALLBACK CallbackOnFrame(HWND hWnd, LPVIDEOHDR lpVHdr);
 > ~~~~
 >
-> **ImageProcessBaseDlg.h**맨 위에다가 윗 소스를 추가하고
+> **ImageProcessBaseDlg.h**맨 위(#pragma once 밑)에다가 윗 소스를 추가하고
 >
 >~~~~
 >    void OnDestroy();
@@ -48,4 +48,4 @@
 >    CStatic m_stDisplay;
 > ~~~~
 >
-> *class CImageProcessBaseDlg : public CDialogEx* 안에 윗 소스를 추가해주면 된다.
+> *class CImageProcessBaseDlg : public CDialogEx* 안 마지막에 윗 소스를 추가해주면 된다.
