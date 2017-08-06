@@ -26,7 +26,7 @@
 > 
 > 1. **ImageProcessBaseDlg.h**에 vfw 라이브러리 추가
 > ~~~~
-> #pragma comment(lib,"vfw32,lib")
+> #pragma comment(lib,"vfw32.lib")
 >
 > #include"vfw.h"
 > #include"afxwin.h"
