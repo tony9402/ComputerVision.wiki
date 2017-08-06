@@ -49,6 +49,7 @@
 > ~~~~
 >
 > *class CImageProcessBaseDlg : public CDialogEx* 안 마지막에 윗 소스를 추가해주면 된다.
+>
 > (아래 그림 참고)
 > <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source.JPEG?raw=true" width="720" height="640">
 >
