@@ -123,9 +123,13 @@
 > 
 >    return (LRESULT)true;
 >}
->
+>~~~~
 > 윗 소는 OnDestroy 함수와 콜백함수이다. 이 소스는 맨 밑에 넣으면 된다.
 > 
+> <img src="" width="" height="">
 > 
-> 
-> 
+> <img src="" width="" height="">
+>
+> <img src="" width="" height="">
+>
+> <img src="" width="" height="">
