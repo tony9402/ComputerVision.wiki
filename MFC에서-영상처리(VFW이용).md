@@ -125,10 +125,15 @@
 >}
 >~~~~
 > 윗 소는 OnDestroy 함수와 콜백함수이다. 이 소스는 맨 밑에 넣으면 된다.
-> 
+> ***
 > <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source2.JPEG?raw=true" width="640" height="480">
-> 
-> <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source%203.JPEG?raw=true" width="480" height="360">
+>
+> ***
+>
+> <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source%203.JPEG?raw=true" width="300" height="240">
+>
+> ***
 >
 > <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source%204.JPEG?raw=true" width="640" height="480">
 >
+> ***
