@@ -17,7 +17,7 @@
 
 <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Making%20MFC2.JPEG?raw=true" width="640" height="480">
 
-**대화 상자 기반**으로 선택하고 **SDL(Security Development Lifecycle)**을 해제해주자
+**대화 상자 기반**으로 선택하고 **SDL**(Security Development Lifecycle)을 해제해주자
 ***
 
 
@@ -49,4 +49,83 @@
 > ~~~~
 >
 > *class CImageProcessBaseDlg : public CDialogEx* 안 마지막에 윗 소스를 추가해주면 된다.
-> <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source.JPEG?raw=true" width="640 height="480">
+> <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source.JPEG?raw=true" width="640" height="480">
+>
+> 2. **ImageProcessBaseDlg.cpp** 웹캠 연결 소스 추가
+> ~~~~
+>RECT m_Rect = { 0, 0, 640, 480 };     // 생성하고 싶은 사이즈를 RECT 변수에 초기화. 
+>                                      //  여기서는 1024x768로 설정하였다.
+>    AdjustWindowRect(&m_Rect, WS_OVERLAPPEDWINDOW, FALSE);
+>    int width = m_Rect.right - m_Rect.left;
+>    int height = m_Rect.bottom - m_Rect.top;
+>    this->SetWindowPos(NULL, 0, 0, width, height, SWP_NOSIZE);
+> 
+>    // 윈도우 생성
+>    m_Cap = capCreateCaptureWindow(TEXT("Image Test"), WS_CHILD 
+>                                     | WS_VISIBLE, 0, 0, 640, 480, this->m_hWnd, NULL);
+> 
+>    // 콜백함수 지정
+>    if (capSetCallbackOnFrame(m_Cap, CallbackOnFrame) == FALSE) {
+>        return FALSE;
+>    }
+> 
+>    // 카메라 드라이버와 연결
+>    if (capDriverConnect(m_Cap, 0) == FALSE) {
+>        return FALSE;
+>    }
+> 
+>    capPreviewRate(m_Cap, 33);    // 초당 프레임 지정
+>    capOverlay(m_Cap, false);
+>    capPreview(m_Cap, true);        // 미리보기 기능 설정
+> 
+>    if (BmInfo.bmiHeader.biBitCount != 24) {
+> 
+>        BmInfo.bmiHeader.biBitCount = 24;
+>        BmInfo.bmiHeader.biCompression = 0;
+>        BmInfo.bmiHeader.biSizeImage = BmInfo.bmiHeader.biWidth * 
+>                                       BmInfo.bmiHeader.biHeight * 3;
+> 
+>        capGetVideoFormat(m_Cap, &BmInfo, sizeof(BITMAPINFO));
+>    }
+> ~~~~
+> *BOOL CImageProcessDlg::OnInitDialog()* 안에 TODO 주석처리 된 부분 밑에 윗 소스를 추가하면 된다.
+> 
+> ~~~~
+> BITMAPINFO BmInfo;
+> LPBYTE pImgBuffer;
+> ~~~~
+> 윗 소스는 vfw 라이브러리의 웹캠 연결을 위한 코드이다.
+> 
+> bmInfo 변수는 거의 윗쪽에 전역변수로 선언해 두면 된다.
+> 
+> 
+> ~~~~
+> void CImageProcessBaseDlg::OnDestroy()
+> {
+>    CDialog::OnDestroy();
+> 
+>    capDriverDisconnect(m_Cap);
+> 
+>    if (pImgBuffer != NULL) {
+>        delete[] pImgBuffer;
+>    }
+>}
+> 
+>LRESULT CALLBACK CallbackOnFrame(HWND hWnd, LPVIDEOHDR lpVHdr)
+>{
+>    /* 
+>    영상 데이터는 
+>    lpVHdr->lpData 에 1차원 배열로 저장되어 있다.
+>
+>    여기에 영상처리 코드를 넣으면 된다.
+>    
+>    */
+> 
+>    return (LRESULT)true;
+>}
+>
+> 윗 소는 OnDestroy 함수와 콜백함수이다. 이 소스는 맨 밑에 넣으면 된다.
+> 
+> 
+> 
+> 
