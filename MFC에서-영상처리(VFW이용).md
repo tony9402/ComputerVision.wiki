@@ -48,7 +48,7 @@
 >    CStatic m_stDisplay;
 > ~~~~
 >
-> *class CImageProcessBaseDlg : public CDialogEx* 안 마지막에 윗 소스를 추가해주면 된다.
+> *class CImageProcessBaseDlg : public CDialogEx* 안 마지막에 윗 소스를 추가해주면 된다.(아래 그림 참고)
 > <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source.JPEG?raw=true" width="720" height="640">
 >
 > 2. **ImageProcessBaseDlg.cpp** 웹캠 연결 소스 추가
@@ -124,7 +124,7 @@
 >    return (LRESULT)true;
 >}
 >~~~~
-> 윗 소는 OnDestroy 함수와 콜백함수이다. 이 소스는 맨 밑에 넣으면 된다.
+> 윗 소는 OnDestroy 함수와 콜백함수이다. 이 소스는 맨 밑에 넣으면 된다.(아래 그림 참고)
 > ***
 > <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Add%20Source2.JPEG?raw=true" width="640" height="480">
 >
