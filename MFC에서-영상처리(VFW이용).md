@@ -5,7 +5,7 @@
 >
 >
 >
-> <img src="https://raw.githubusercontent.com/tony9402/ComputerVision/master/Pictures/Making%20MFC.JPEG?token=Ac0_RDHPo5pbRZV6oEbQHHoWJIBIT8kKks5Zj7-SwA%3D%3D" width="640" height="480">>
+> <img src="https://github.com/tony9402/ComputerVision/blob/master/Pictures/Making%20MFC.JPEG?raw=true" width="640" height="480">>
 >
 >
 >
